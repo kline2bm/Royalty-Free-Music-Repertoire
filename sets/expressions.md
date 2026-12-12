@@ -1,16 +1,16 @@
 # Static Sets
 
 ## Emotion
-A percent sign followed by a letter  
+One letter  
 | | |
 |-|-|
-|%A|Angry|
-|%C|Calm|
-|%F|Fearful|
-|%H|Happy|
-|%N|Neutral|
-|%R|Romantic|
-|%S|Sad|
+|A|Angry|
+|C|Calm|
+|F|Fearful|
+|H|Happy|
+|N|Neutral|
+|R|Romantic|
+|S|Sad|
 
 ## Source
 An at-sign followed by a letter  
