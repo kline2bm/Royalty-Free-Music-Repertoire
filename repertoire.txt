@@ -1689,3 +1689,4 @@ a432|PC KM APNO STRS
 space explorers|IC KM FLUT SYNZ TRBN
 // TODO: filter all STRS and check for PIZZ
 // TODO: iterate Incompetech; if not on main search page, KM -> AY
+// TODO: replace | with $ (`Title|SE AT INST` becomes `Title$SE AT INST`)
