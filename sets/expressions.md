@@ -184,6 +184,7 @@ Four letters
 |HPRC|Human Percussion|
 |JORG|Jazz/Rock Organ|
 |KLBA|Kalimba|
+|KZOO|Kazoo|
 |MDLN|Mandolin|
 |MRBA|Marimba|
 |MUTE|Muted Brass|
